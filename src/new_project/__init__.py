@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from new-project!")
+    print("Hello from Harshini!")
