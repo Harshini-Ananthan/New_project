@@ -1,0 +1,13 @@
+ollama
+matplotlib
+sentence-transformers
+diffusers
+transformers
+numpy
+pandas
+torch
+scikit-learn
+google-genai
+pypdf
+langchain
+langchain-text-splitters
